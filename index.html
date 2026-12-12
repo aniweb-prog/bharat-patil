@@ -30,14 +30,17 @@ a{color:inherit}html{scroll-behavior:smooth;scroll-padding-top:80px}
 <style>
 nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:70px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
-.logo i{width:36px;height:36px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;line-height:1}
+.logo svg{flex:none}
+.logo b{display:block;font-size:21px;font-weight:700;letter-spacing:.06em;color:var(--teal)}
+.logo em{display:block;font-style:normal;font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--mute);margin-top:5px}
+nav .wrap{height:78px}
 nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0}
 nav ul a{text-decoration:none;font-size:15px;color:var(--mute);font-weight:500}nav ul a:hover{color:var(--teal)}
-@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
+@media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}@media(max-width:520px){.logo em{display:none}.logo b{font-size:18px}nav .btn{padding:0 14px}}
 </style>
 <nav><div class="wrap">
- <a class="logo" href="#top"><i>BP</i>Bharat Patil &amp; Associates</a>
+ <a class="logo" href="#top" aria-label="Bharat Patil &amp; Associates"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="11" fill="#19514d"/><path d="M11 32V12h8.5c4 0 6.3 2 6.3 5.1 0 2.1-1.2 3.6-3 4.2 2.3.5 3.8 2.3 3.8 4.7 0 3.6-2.6 6-6.9 6H11zm4.2-11.9h3.7c1.9 0 2.9-.9 2.9-2.4s-1-2.3-2.9-2.3h-3.7v4.7zm0 8.5h4.2c2 0 3.1-1 3.1-2.6s-1.1-2.6-3.1-2.6h-4.2v5.2z" fill="#fff"/><path d="M28 32V12h6.4c4 0 6.6 2.4 6.6 6s-2.6 6-6.6 6h-2.2v8H28zm4.2-11.7h2c1.8 0 2.8-.9 2.8-2.3s-1-2.3-2.8-2.3h-2v4.6z" fill="#8fd9c5"/></svg><span><b>BHARAT PATIL</b><em>&amp; ASSOCIATES · CHARTERED ACCOUNTANTS</em></span></a>
  <ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#tools">GST calculator</a></li><li><a href="#contact">Contact</a></li></ul>
  <a class="btn p" href="#contact">Contact us</a>
 </div></nav>
@@ -164,7 +167,7 @@ footer{background:var(--teal);color:#d6ebe7;padding:28px 0;font-size:14px}
   </div>
  </div>
 </div></section>
-<footer><div class="wrap">© 2026 Bharat Patil &amp; Associates, Chartered Accountants · Website concept</div></footer>
+<footer><div class="wrap"><b style="color:#fff;letter-spacing:.06em">BHARAT PATIL &amp; ASSOCIATES</b><br>© 2026 Bharat Patil &amp; Associates, Chartered Accountants · Website concept</div></footer>
 
 <script>
 {
