@@ -4,243 +4,185 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bharat Patil & Associates — Chartered Accountants, Airoli</title>
-<meta name="claude:search" content="A redesigned website concept for a chartered accountancy firm in Airoli, Navi Mumbai. Visitors browse GST, income tax, audit and company registration services in a bento grid, use a live GST calculator, and find contact details. Deep teal with frosted liquid-glass panels and mint accents.">
+<meta name="claude:search" content="A clean, simple website concept for a chartered accountancy firm in Airoli, Navi Mumbai. Visitors see GST, income tax, audit and registration services, reasons to choose the firm, sample reviews, a GST calculator and contact details. White page with deep teal accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f8f6,#06110f);--ink:light-dark(#0b1d1b,#e8f4f0);--mute:light-dark(#4a5f5c,#9db5b0);--teal:#19514d;--deep:#0c2d2a;--mint:#b8f5d0;--glass:light-dark(rgba(255,255,255,.62),rgba(255,255,255,.06));--line:light-dark(rgba(25,81,77,.14),rgba(184,245,208,.14))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--teal:#19514d;--teal2:#2a7a72;--soft:#eef6f4;--ink:#13201f;--mute:#5b6b69;--line:#e1ebe9;--bg:#fff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-weight:500;font-family:"Cormorant Garamond",serif,sans-serif;line-height:1.05;margin:0}
-a{color:inherit}html{scroll-padding-top:80px;scroll-behavior:smooth}
-.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
-.g{background:var(--glass);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid var(--line);border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 10px 40px -18px rgba(12,45,42,.35)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px}
-.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:700;letter-spacing:-.02em}
+a{color:inherit}html{scroll-behavior:smooth;scroll-padding-top:80px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.sec{padding:80px 0}.alt{background:var(--soft)}
+.sec h2{font-size:clamp(28px,3.5vw,40px)}
+.lead{color:var(--mute);font-size:17px;max-width:38em;margin:12px 0 40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:10px;font-weight:600;text-decoration:none;border:0;cursor:pointer;font-size:15px;font-family:inherit}
+.p{background:var(--teal);color:#fff}.p:hover{background:var(--teal2)}
+.o{border:1.5px solid var(--teal);color:var(--teal);background:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}
+:focus-visible{outline:3px solid var(--teal2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-nav{position:sticky;top:12px;z-index:10;margin:12px auto 0;max-width:1240px;padding:0 20px}
-nav .g{display:flex;align-items:center;gap:16px;padding:10px 10px 10px 20px;border-radius:99px}
-.logo{display:flex;align-items:center;gap:10px;font:600 17px "Cormorant Garamond",serif;text-decoration:none}
-.logo i{width:34px;height:34px;border-radius:10px;background:var(--teal);color:var(--mint);display:grid;place-items:center;font-style:normal;font-size:14px}
-nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
-nav ul a{display:block;padding:10px 14px;border-radius:99px;text-decoration:none;font-size:14px;font-weight:500;color:var(--mute)}
-nav ul a:hover{background:var(--line);color:var(--ink)}
-nav .btn{background:var(--teal);color:#fff;min-height:42px}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none}
+.logo i{width:36px;height:36px;border-radius:9px;background:var(--teal);color:#fff;display:grid;place-items:center;font-style:normal;font-size:14px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{text-decoration:none;font-size:15px;color:var(--mute);font-weight:500}nav ul a:hover{color:var(--teal)}
 @media(max-width:860px){nav ul{display:none}nav .btn{margin-left:auto}}
 </style>
-<nav><div class="g">
-  <a class="logo" href="#top"><i>BP</i>Bharat Patil &amp; Associates</a>
-  <ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#tools">GST calculator</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
-  <a class="btn" href="#contact">Book a consultation</a>
+<nav><div class="wrap">
+ <a class="logo" href="#top"><i>BP</i>Bharat Patil &amp; Associates</a>
+ <ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#tools">GST calculator</a></li><li><a href="#contact">Contact</a></li></ul>
+ <a class="btn p" href="#contact">Contact us</a>
 </div></nav>
 
 <style>
-.hero{position:relative;margin-top:-70px;padding:150px 0 70px;background:radial-gradient(60% 70% at 85% 20%,#2c8a7f 0,transparent 60%),radial-gradient(50% 60% at 10% 90%,#1d6a62 0,transparent 60%),var(--deep);color:#eafaf3;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
-.hero h1{font-size:clamp(38px,5.6vw,66px);letter-spacing:-.02em}
-.hero p{font-size:18px;color:#b9d6cf;max-width:34em;margin:22px 0 30px}
-.hero .btn.p{background:var(--mint);color:var(--deep)}.hero .btn.s{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.hero{padding:80px 0 70px;background:linear-gradient(180deg,var(--soft),#fff)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:50px;align-items:center}
+.hero small{color:var(--teal);font-weight:600}
+.hero h1{font-size:clamp(34px,5vw,54px);margin:12px 0 18px}
+.hero p{font-size:18px;color:var(--mute);max-width:32em;margin:0 0 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.orb{position:absolute;border-radius:50%;filter:blur(2px);animation:fl 9s ease-in-out infinite alternate}
-@keyframes fl{to{transform:translateY(-24px) scale(1.04)}}
-.stage{position:relative;aspect-ratio:1/1;max-width:480px;width:100%;justify-self:center}
-.stage .g{position:absolute;color:#eafaf3;background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.2);padding:20px}
-.stage b{display:block;font:600 40px "Cormorant Garamond",serif;color:var(--mint)}
-.stage small{color:#b9d6cf;font-size:13px}
-.ret{inset:6% 8% auto auto;width:68%}
-.ret .row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
-.ret .ok{color:var(--mint);font-weight:600}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:380px}}
+.stats{display:grid;gap:14px}
+.stats .card{display:flex;align-items:center;gap:18px;padding:22px 26px}
+.stats b{font-size:34px;color:var(--teal);min-width:3.4em}
+.stats span{color:var(--mute)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
 </style>
-<header class="hero" id="top">
-  <div class="orb" style="width:260px;height:260px;right:-60px;top:80px;background:radial-gradient(circle at 30% 30%,rgba(184,245,208,.55),rgba(44,138,127,.1))"></div>
-  <div class="wrap">
-    <div>
-      <h1>Your numbers, handled with care since 2010.</h1>
-      <p>GST, income tax, audit and company registration for individuals, firms and companies — from one Chartered Accountancy team in Airoli, Navi Mumbai.</p>
-      <div class="cta"><a class="btn p" href="#contact">Talk to a CA</a><a class="btn s" href="#services">Explore services</a></div>
-    </div>
-    <div class="stage" aria-hidden="true">
-      <div class="g ret">
-        <small>Compliance tracker</small>
-        <div class="row"><span>GSTR-1</span><span class="ok">Filed ✓</span></div>
-        <div class="row"><span>GSTR-3B</span><span class="ok">Filed ✓</span></div>
-        <div class="row"><span>TDS return</span><span class="ok">Filed ✓</span></div>
-        <div class="row" style="border:0"><span>ITR</span><span>In review</span></div>
-      </div>
-      <div class="g" style="left:0;bottom:22%;width:44%"><b>16+</b><small>years of practice</small></div>
-      <div class="g" style="right:4%;bottom:0;width:50%"><b>2000+</b><small>satisfied clients</small></div>
-    </div>
-  </div>
-</header>
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <small>Chartered Accountants · Airoli, Navi Mumbai</small>
+  <h1>Trusted tax, audit and GST experts since 2010.</h1>
+  <p>Simple, reliable financial compliance for individuals, firms and companies — handled by an experienced team.</p>
+  <div class="cta"><a class="btn p" href="#contact">Book a consultation</a><a class="btn o" href="#services">Our services</a></div>
+ </div>
+ <div class="stats">
+  <div class="card"><b>16+</b><span>Years of experience</span></div>
+  <div class="card"><b>2000+</b><span>Satisfied clients</span></div>
+  <div class="card"><b>22+</b><span>Team members</span></div>
+ </div>
+</div></header>
 
 <style>
-.sec{padding:90px 0}
-.sec h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.02em;max-width:16em}
-.lead{color:var(--mute);font-size:17px;max-width:40em;margin:14px 0 40px}
-.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:16px}
-.bento .g{padding:28px;display:flex;flex-direction:column;transition:transform .3s}
-.bento .g:hover{transform:translateY(-4px)}
-.bento h3{font-size:23px;margin:14px 0 10px}
-.bento p{color:var(--mute);margin:0 0 14px;font-size:15px}
-.ic{width:46px;height:46px;border-radius:14px;background:var(--teal);color:var(--mint);display:grid;place-items:center}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.tags span{font-size:13px;padding:5px 11px;border-radius:99px;background:var(--line)}
-.w2{grid-column:span 2}.h2{grid-row:span 2}
-.feat{background:linear-gradient(160deg,#19514d,#0c2d2a)!important;color:#eafaf3}
-.feat p{color:#b9d6cf}.feat .tags span{background:rgba(184,245,208,.14)}.feat .ic{background:var(--mint);color:var(--deep)}
-.big{font:600 clamp(54px,6vw,80px) "Cormorant Garamond",serif;color:var(--teal);line-height:1}
-:root[data-theme=dark] .big{color:var(--mint)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:var(--mint)}}
-@media(max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.bento{grid-template-columns:1fr}.w2,.h2{grid-column:auto;grid-row:auto}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc h3{font-size:19px;margin:16px 0 8px}.svc p{margin:0;color:var(--mute);font-size:15px}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--soft);color:var(--teal);display:grid;place-items:center}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid{grid-template-columns:1fr}}
 </style>
 <section class="sec" id="services"><div class="wrap">
-  <h2>Everything your business files, in one place.</h2>
-  <p class="lead">End-to-end professional services with a practical, solution-oriented approach — from your first registration to your annual audit.</p>
-  <div class="bento" id="bento"></div>
+ <h2>Our services</h2>
+ <p class="lead">Everything your business needs to stay compliant, under one roof.</p>
+ <div class="grid" id="svc"></div>
 </div></section>
 
 <style>
-.tools{background:var(--deep);color:#eafaf3;position:relative;overflow:hidden}
-.tools .lead{color:#b9d6cf}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.calc .g{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);padding:30px;color:#eafaf3}
-label{display:block;font-size:14px;color:#b9d6cf;margin:0 0 8px}
-input,select{width:100%;min-height:52px;font:400 18px Manrope;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:#fff;margin-bottom:20px}
-.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
-.seg button{flex:1;min-height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#eafaf3;font:500 15px Manrope;cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--mint);color:var(--deep);border-color:var(--mint)}
-.out .r{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-.out .tot{font:600 clamp(36px,4vw,50px) "Cormorant Garamond",serif;color:var(--mint);margin-top:18px}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.why .card{display:flex;gap:16px}.why .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.why h3{font-size:18px;margin-bottom:4px}.why p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:700px){.why{grid-template-columns:1fr}}
+</style>
+<section class="sec alt" id="why"><div class="wrap">
+ <h2>Why choose Bharat Patil &amp; Associates</h2>
+ <p class="lead">The depth of a large firm, with the personal attention of a local one.</p>
+ <div class="why" id="why-l"></div>
+</div></section>
+
+<style>
+.rv q{display:block;font-size:16px;quotes:none;margin:12px 0 16px}
+.st{color:#d4a23a;letter-spacing:2px}.rv small{color:var(--mute);font-weight:600}
+.note{display:inline-block;font-size:13px;padding:5px 12px;border-radius:99px;background:var(--soft);color:var(--mute);margin-bottom:24px}
+</style>
+<section class="sec" id="reviews"><div class="wrap">
+ <h2>What our clients say</h2>
+ <p style="margin:12px 0 0"><span class="note">Sample reviews for design preview — to be replaced with real client reviews</span></p>
+ <div class="grid" id="rv"></div>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+label{display:block;font-size:14px;font-weight:600;margin:0 0 8px}
+input,select,textarea{width:100%;min-height:50px;font:16px "Plus Jakarta Sans",sans-serif;padding:0 14px;border-radius:10px;border:1px solid #cfdcd9;background:#fff;color:var(--ink);margin-bottom:18px}
+textarea{padding:12px 14px;min-height:100px}
+.seg{display:flex;gap:8px;margin-bottom:18px}
+.seg button{flex:1;min-height:46px;border-radius:10px;border:1px solid #cfdcd9;background:#fff;font:600 15px "Plus Jakarta Sans";cursor:pointer;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.out .r{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.tot{font-size:38px;font-weight:700;color:var(--teal);margin-top:16px}
 @media(max-width:760px){.calc{grid-template-columns:1fr}}
 </style>
-<section class="sec tools" id="tools"><div class="wrap">
-  <h2>GST calculator</h2>
-  <p class="lead">One of the quick tools from our Knowledge Bank. Add or remove GST in a second.</p>
-  <div class="calc">
-    <div class="g">
-      <label for="amt">Amount (₹)</label><input id="amt" type="number" inputmode="decimal" value="10000" min="0">
-      <label>GST rate</label><div class="seg" id="rate"></div>
-      <label>Calculation</label><div class="seg" id="mode"><button aria-pressed="true" data-m="add">Add GST</button><button aria-pressed="false" data-m="rem">Remove GST</button></div>
-    </div>
-    <div class="g out" aria-live="polite">
-      <div class="r"><span>Net amount</span><b id="net"></b></div>
-      <div class="r"><span>CGST</span><b id="cg"></b></div>
-      <div class="r"><span>SGST</span><b id="sg"></b></div>
-      <div class="r"><span>Total GST</span><b id="tg"></b></div>
-      <div class="tot" id="tot"></div><small style="color:#b9d6cf">Gross amount (intra-state supply)</small>
-    </div>
+<section class="sec alt" id="tools"><div class="wrap">
+ <h2>GST calculator</h2>
+ <p class="lead">Quickly add or remove GST from any amount.</p>
+ <div class="calc">
+  <div class="card">
+   <label for="amt">Amount (₹)</label><input id="amt" type="number" inputmode="decimal" value="10000" min="0">
+   <label>GST rate</label><div class="seg" id="rate"></div>
+   <label>Calculation</label><div class="seg" id="mode"><button aria-pressed="true" data-m="add">Add GST</button><button aria-pressed="false" data-m="rem">Remove GST</button></div>
   </div>
-</div></section>
-
-
-<style>
-.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:50px;align-items:start}
-.why ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.why li{padding:24px 26px}.why li h3{font-size:24px;margin-bottom:6px}.why li p{margin:0;color:var(--mute);font-size:15px}
-.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
-.rv .g{padding:28px;display:flex;flex-direction:column;gap:16px}
-.rv q{font:500 21px/1.35 "Cormorant Garamond",serif;quotes:none}
-.rv .st{color:#c9a54a;letter-spacing:2px}.rv small{color:var(--mute)}
-.note{display:inline-block;font-size:13px;padding:6px 12px;border-radius:99px;background:var(--line);color:var(--mute)}
-@media(max-width:860px){.why,.rv{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="why" style="padding-top:0"><div class="wrap">
- <div class="why">
-  <div><h2>Why Airoli's businesses trust Bharat Patil &amp; Associates</h2><p class="lead">Sixteen years, more than two thousand clients and a 22-member team under one roof — the depth of a large firm with the access of a local one.</p><a class="btn" style="background:var(--teal);color:#fff" href="#contact">Meet the team</a></div>
-  <ol>
-   <li class="g"><h3>One firm for everything</h3><p>GST, income tax, audit, ROC and registrations handled together, so nothing falls between two consultants.</p></li>
-   <li class="g"><h3>A team, not one person</h3><p>22+ professionals mean your filings move even in peak season, without missed due dates.</p></li>
-   <li class="g"><h3>We stand with you at hearings</h3><p>Notices, appeals and departmental representation handled by the people who prepared your returns.</p></li>
-   <li class="g"><h3>Rooted in Navi Mumbai since 2010</h3><p>A Sector-6 Airoli office you can walk into, with a WhatsApp line for quick questions.</p></li>
-  </ol>
+  <div class="card out" aria-live="polite">
+   <div class="r"><span>Net amount</span><b id="net"></b></div>
+   <div class="r"><span>CGST</span><b id="cg"></b></div>
+   <div class="r"><span>SGST</span><b id="sg"></b></div>
+   <div class="r"><span>Total GST</span><b id="tg"></b></div>
+   <div class="tot" id="tot"></div><small style="color:var(--mute)">Gross amount (intra-state)</small>
+  </div>
  </div>
- <h2 style="margin-top:90px">What clients say</h2>
- <p style="margin:14px 0 0"><span class="note">Sample reviews for this design preview — to be replaced with real client reviews</span></p>
- <div class="rv" id="rv"></div>
 </div></section>
 
 <style>
-.ab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
-.ab .g{padding:30px}.ab small{color:var(--mute);font-size:15px}
-@media(max-width:760px){.ab{grid-template-columns:1fr}}
-</style>
-<section class="sec" id="about"><div class="wrap">
-  <h2>A Navi Mumbai practice that has grown with its clients.</h2>
-  <div class="ab">
-    <div class="g"><div class="big">2010</div><small>Established in Airoli</small></div>
-    <div class="g"><div class="big">22+</div><small>Professionals on the team</small></div>
-    <div class="g"><div class="big">2000+</div><small>Satisfied clients served</small></div>
-  </div>
-</div></section>
-
-<style>
-.ct{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}
-.ct .g{padding:34px}
-.ct .feat h2{color:#fff}
-.ci{display:grid;gap:18px}.ci div small{display:block;color:var(--mute);font-size:13px}.ci div span{font-weight:600;font-size:17px}
-form input,form select,form textarea{background:rgba(0,0,0,.2);color:#fff;border:1px solid rgba(255,255,255,.2)}
-textarea{width:100%;min-height:100px;font:16px Manrope;padding:14px 16px;border-radius:14px;margin-bottom:20px}
-#ok{display:none;color:var(--mint);font-weight:600;margin-top:12px}
-footer{padding:30px 0 50px;color:var(--mute);font-size:14px}
+.ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:20px}
+.ci div{padding:14px 0;border-bottom:1px solid var(--line)}.ci div:last-of-type{border:0}
+.ci small{display:block;color:var(--mute);font-size:13px}.ci span{font-weight:600}
+#ok{display:none;color:var(--teal);font-weight:600;margin-top:12px}
+footer{background:var(--teal);color:#d6ebe7;padding:28px 0;font-size:14px}
 @media(max-width:860px){.ct{grid-template-columns:1fr}}
 </style>
-<section class="sec" id="contact" style="padding-top:20px"><div class="wrap ct">
-  <form class="g feat" id="f">
-    <h2 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:24px">Let's sort your compliance.</h2>
-    <label for="n">Name</label><input id="n" required>
-    <label for="p">Phone</label><input id="p" type="tel" required>
-    <label for="s">I need help with</label><select id="s"><option>GST</option><option>Income tax</option><option>Audit</option><option>Business registration</option><option>Something else</option></select>
-    <label for="m">Message</label><textarea id="m"></textarea>
-    <button class="btn" style="background:var(--mint);color:var(--deep)">Request a callback</button>
-    <div id="ok">Thank you — demo form, no message was sent.</div>
+<section class="sec" id="contact"><div class="wrap">
+ <h2>Get in touch</h2>
+ <p class="lead">Tell us what you need and we'll call you back.</p>
+ <div class="ct">
+  <form class="card" id="f">
+   <label for="n">Name</label><input id="n" required>
+   <label for="ph">Phone</label><input id="ph" type="tel" required>
+   <label for="s">Service</label><select id="s"><option>GST</option><option>Income tax</option><option>Audit</option><option>Business registration</option><option>Other</option></select>
+   <label for="m">Message</label><textarea id="m"></textarea>
+   <button class="btn p">Request a callback</button>
+   <div id="ok">Thank you — demo form, no message was sent.</div>
   </form>
-  <div class="g ci">
-    <div><small>Office</small><span>Office No A-1, Sukhmani CHS, Plot No. 11, Sector-6, Airoli, Navi Mumbai 400708</span></div>
-    <div><small>Phone</small><span><a href="tel:+919892303262">+91 98923 03262</a> · <a href="tel:02268833138">022 6883 3138</a></span></div>
-    <div><small>WhatsApp</small><span><a href="https://wa.me/918496002002">+91 84960 02002</a></span></div>
-    <div><small>Email</small><span><a href="mailto:bharatpatilca@gmail.com">bharatpatilca@gmail.com</a></span></div>
-    <a class="btn" style="background:#25D366;color:#06110f;justify-self:start" href="https://wa.me/918496002002">Chat on WhatsApp</a>
+  <div class="card ci">
+   <div><small>Office</small><span>Office No A-1, Sukhmani CHS, Plot No. 11, Sector-6, Airoli, Navi Mumbai 400708</span></div>
+   <div><small>Phone</small><span><a href="tel:+919892303262">+91 98923 03262</a> · <a href="tel:02268833138">022 6883 3138</a></span></div>
+   <div><small>WhatsApp</small><span><a href="https://wa.me/918496002002">+91 84960 02002</a></span></div>
+   <div><small>Email</small><span><a href="mailto:bharatpatilca@gmail.com">bharatpatilca@gmail.com</a></span></div>
+   <a class="btn" style="background:#25D366;color:#fff;margin-top:10px" href="https://wa.me/918496002002">Chat on WhatsApp</a>
   </div>
-</div>
-<footer class="wrap">© 2026 Bharat Patil &amp; Associates, Chartered Accountants · Website concept</footer>
-</section>
+ </div>
+</div></section>
+<footer><div class="wrap">© 2026 Bharat Patil &amp; Associates, Chartered Accountants · Website concept</div></footer>
 
 <script>
 {
-const ico=p=>`<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></div>`;
-const S=[
- {c:'w2 h2 feat',i:'<path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/>',t:'GST',d:'Registration, amendments and every return on time — so notices never land on your desk.',k:['Registration','GSTR-1','GSTR-3B','Annual return','Notices & appeals']},
- {c:'w2',i:'<path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',t:'Income tax',d:'ITR filing for individuals, firms and companies, plus planning that keeps more in your pocket.',k:['ITR filing','Tax planning','Advisory']},
- {c:'',i:'<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',t:'Audit & assurance',d:'Statutory, tax, internal and concurrent audits.',k:[]},
- {c:'',i:'<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>',t:'Business setup',d:'Pvt Ltd, LLP and partnership registration.',k:[]},
- {c:'',i:'<path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/>',t:'Accounting & ROC',d:'Bookkeeping, ROC filings and ongoing compliance.',k:[]},
- {c:'w2',i:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/>',t:'Operation consultancy',d:'Specialised advisory for growing businesses.',k:['Working capital finance','SEZ','Company law','Societies & trusts','Merchant banking']},
- {c:'',i:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',t:'Representation',d:'Departmental hearings, notices and appeals.',k:[]}
-];
-document.getElementById('bento').innerHTML=S.map(s=>`<article class="g ${s.c}">${ico(s.i)}<h3>${s.t}</h3><p>${s.d}</p>${s.k.length?`<div class="tags">${s.k.map(x=>`<span>${x}</span>`).join('')}</div>`:''}</article>`).join('');
-
-const V=[["Our GST returns have not been late once since we moved our accounts here. Every notice was answered before we even worried.","Manufacturing unit owner","MIDC Airoli"],["They registered our private limited company and set up our books from day one. Clear advice, no jargon.","Startup founder","Navi Mumbai"],["Years of ITR filing for our whole family, and they always find a sensible way to plan our tax.","Salaried professional","Thane"]];
-document.getElementById('rv').innerHTML=V.map(v=>`<figure class="g" style="margin:0"><div class="st">★★★★★</div><q>${v[0]}</q><small>${v[1]} · ${v[2]}</small></figure>`).join('');
-const R=[5,12,18,28];let rate=18,mode='add';
-const rb=document.getElementById('rate');
-rb.innerHTML=R.map(r=>`<button data-r="${r}" aria-pressed="${r===18}">${r}%</button>`).join('');
-const f=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2});
-const amt=document.getElementById('amt');
-function calc(){const a=+amt.value||0;let net,g;if(mode==='add'){net=a;g=a*rate/100}else{net=a*100/(100+rate);g=a-net}
- net=Math.round(net*100)/100;g=Math.round(g*100)/100;
- document.getElementById('net').textContent=f(net);document.getElementById('cg').textContent=f(g/2);document.getElementById('sg').textContent=f(g/2);document.getElementById('tg').textContent=f(g);document.getElementById('tot').textContent=f(net+g)}
-rb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;rate=+b.dataset.r;rb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc()});
-const mb=document.getElementById('mode');
-mb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;mb.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));calc()});
-amt.addEventListener('input',calc);calc();
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+const I={gst:'<path d="M4 4h16v16H4z"/><path d="M4 9h16M9 4v16"/>',tax:'<path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>',aud:'<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',bus:'<path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/>',acc:'<path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/>',rep:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'};
+const svg=p=>`<div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg></div>`;
+const S=[['gst','GST','Registration, amendments and timely GSTR-1, GSTR-3B and annual returns.'],['tax','Income tax','ITR filing for individuals, firms and companies, with tax planning.'],['aud','Audit & assurance','Statutory, tax, internal and concurrent audits.'],['bus','Business registration','Private limited, LLP and partnership firm registration.'],['acc','Accounting & ROC','Bookkeeping, ROC filings and ongoing compliance.'],['rep','Notices & appeals','Replies to notices and representation before departments.']];
+document.getElementById('svc').innerHTML=S.map(s=>`<div class="card svc">${svg(I[s[0]])}<h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const W=[['One firm for everything','GST, tax, audit and ROC handled together — no running between consultants.'],['An experienced team','22+ professionals, so deadlines are met even in peak season.'],['With you at every hearing','Notices and appeals handled by the people who prepared your returns.'],['Local since 2010','Walk into our Airoli office, or message us on WhatsApp.']];
+document.getElementById('why-l').innerHTML=W.map((w,i)=>`<div class="card"><div class="n">${i+1}</div><div><h3>${w[0]}</h3><p>${w[1]}</p></div></div>`).join('');
+const V=[['Our GST returns have never been late since we moved our accounts here.','Manufacturing unit owner, Airoli'],['They registered our company and set up our books from day one. Clear advice, no jargon.','Startup founder, Navi Mumbai'],['Years of ITR filing for our whole family, always with sensible tax planning.','Salaried professional, Thane']];
+document.getElementById('rv').innerHTML=V.map(v=>`<div class="card rv"><div class="st">★★★★★</div><q>${v[0]}</q><small>${v[1]}</small></div>`).join('');
+let rate=18,mode='add';const rb=document.getElementById('rate'),mb=document.getElementById('mode'),amt=document.getElementById('amt');
+rb.innerHTML=[5,12,18,28].map(r=>`<button data-r="${r}" aria-pressed="${r===18}">${r}%</button>`).join('');
+const f=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2}),$=id=>document.getElementById(id);
+function calc(){const a=+amt.value||0;let net,g;if(mode==='add'){net=a;g=a*rate/100}else{net=a*100/(100+rate);g=a-net}net=Math.round(net*100)/100;g=Math.round(g*100)/100;$('net').textContent=f(net);$('cg').textContent=f(g/2);$('sg').textContent=f(g/2);$('tg').textContent=f(g);$('tot').textContent=f(net+g)}
+const pick=(box,cb)=>box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b);calc()});
+pick(rb,b=>rate=+b.dataset.r);pick(mb,b=>mode=b.dataset.m);amt.addEventListener('input',calc);calc();
+$('f').addEventListener('submit',e=>{e.preventDefault();$('ok').style.display='block'});
 }
 </script>
 </body>
