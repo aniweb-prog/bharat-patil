@@ -52,7 +52,27 @@ nav ul a{text-decoration:none;font-size:15px;color:var(--mute);font-weight:500}n
 .hero h1{font-size:clamp(34px,5vw,54px);margin:12px 0 18px}
 .hero p{font-size:18px;color:var(--mute);max-width:32em;margin:0 0 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
-.stats{display:grid;gap:14px}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(70% 80% at 75% 40%,#000,transparent);pointer-events:none}
+.hero .wrap{position:relative}
+.dl{padding:24px;box-shadow:0 30px 60px -30px rgba(25,81,77,.35)}
+.dlh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.live{font-size:12px;font-weight:600;color:var(--teal);display:flex;align-items:center;gap:6px}
+.live i{width:8px;height:8px;border-radius:50%;background:#22b07d;animation:pl 1.6s infinite}
+@keyframes pl{50%{opacity:.3}}
+.dr{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.dr .d{flex:none;width:52px;text-align:center;border-radius:10px;background:var(--soft);padding:6px 0;line-height:1.1}
+.dr .d b{display:block;font-size:20px;color:var(--teal)}.dr .d span{font-size:11px;color:var(--mute);font-weight:600}
+.dr div:nth-child(2){flex:1}.dr strong{display:block;font-size:15px}.dr em{font-style:normal;font-size:13px;color:var(--mute)}
+.dr .left{font-size:13px;font-weight:700;color:var(--teal);white-space:nowrap}.dr .left.u{color:#c2410c}
+.dl small{display:block;margin-top:12px;font-size:12px;color:var(--mute)}
+.band{background:var(--teal);color:#fff;padding:44px 0}
+.band .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.band b{display:block;font-size:clamp(34px,4vw,48px);line-height:1}.band span{color:#bfe0da;font-size:15px}
+@media(max-width:700px){.band .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rv-in{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}.rv-in.on{opacity:1;transform:none}
+.card{transition:transform .25s,box-shadow .25s,border-color .25s}.svc:hover,.why .card:hover{transform:translateY(-5px);box-shadow:0 20px 40px -24px rgba(25,81,77,.4);border-color:#b9d6cf}
+@media (prefers-reduced-motion:reduce){.rv-in{opacity:1;transform:none}.live i{animation:none}}
 .stats .card{display:flex;align-items:center;gap:18px;padding:22px 26px}
 .stats b{font-size:34px;color:var(--teal);min-width:3.4em}
 .stats span{color:var(--mute)}
@@ -65,12 +85,18 @@ nav ul a{text-decoration:none;font-size:15px;color:var(--mute);font-weight:500}n
   <p>Simple, reliable financial compliance for individuals, firms and companies — handled by an experienced team.</p>
   <div class="cta"><a class="btn p" href="#contact">Book a consultation</a><a class="btn o" href="#services">Our services</a></div>
  </div>
- <div class="stats">
-  <div class="card"><b>16+</b><span>Years of experience</span></div>
-  <div class="card"><b>2000+</b><span>Satisfied clients</span></div>
-  <div class="card"><b>22+</b><span>Team members</span></div>
+ <div class="dl card" aria-live="polite">
+  <div class="dlh"><b>Upcoming due dates</b><span class="live"><i></i>Live</span></div>
+  <div id="dl"></div>
+  <small>Standard statutory dates · extensions notified by the government may apply</small>
  </div>
 </div></header>
+<section class="band"><div class="wrap">
+ <div><b data-c="16">0</b><span>Years of practice</span></div>
+ <div><b data-c="2000">0</b><span>Clients served</span></div>
+ <div><b data-c="22">0</b><span>Team members</span></div>
+ <div><b data-c="2010" data-n>2010</b><span>Established in Airoli</span></div>
+</div></section>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -185,6 +211,17 @@ const f=n=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:2}),$=id=>docum
 function calc(){const a=+amt.value||0;let net,g;if(mode==='add'){net=a;g=a*rate/100}else{net=a*100/(100+rate);g=a-net}net=Math.round(net*100)/100;g=Math.round(g*100)/100;$('net').textContent=f(net);$('cg').textContent=f(g/2);$('sg').textContent=f(g/2);$('tg').textContent=f(g);$('tot').textContent=f(net+g)}
 const pick=(box,cb)=>box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cb(b);calc()});
 pick(rb,b=>rate=+b.dataset.r);pick(mb,b=>mode=b.dataset.m);amt.addEventListener('input',calc);calc();
+
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],now=new Date(),t0=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const ev=[];for(let k=0;k<3;k++){const y=now.getFullYear(),m=now.getMonth()+k;
+ ev.push([new Date(y,m,7),'TDS / TCS payment','For deductions of previous month'],[new Date(y,m,11),'GSTR-1','Outward supplies, monthly filers'],[new Date(y,m,20),'GSTR-3B','Summary return & GST payment'])}
+[[5,15,'Advance tax — final instalment'],[8,15,'Advance tax — 1st instalment'],[6,31,'ITR filing','Non-audit individuals'],[11,15,'Advance tax — 3rd instalment'],[2,15,'Advance tax — final instalment']].forEach(a=>{for(const y of [now.getFullYear(),now.getFullYear()+1])ev.push([new Date(y,a[0],a[1]),a[2],a[3]||'Individuals & businesses'])});
+const up=ev.filter(e=>e[0]>=t0).sort((a,b)=>a[0]-b[0]).slice(0,4);
+$('dl').innerHTML=up.map(e=>{const d=Math.round((e[0]-t0)/864e5);return `<div class="dr"><div class="d"><b>${e[0].getDate()}</b><span>${M[e[0].getMonth()]}</span></div><div><strong>${e[1]}</strong><em>${e[2]}</em></div><div class="left${d<=5?' u':''}">${d===0?'Today':d===1?'Tomorrow':d+' days'}</div></div>`}).join('');
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const el=x.target;io.unobserve(el);
+ if(el.dataset.c&&!('n' in el.dataset)){const to=+el.dataset.c,t1=performance.now();const st=n=>{const k=Math.min(1,(n-t1)/1400);el.textContent=Math.round(to*(1-(1-k)**3)).toLocaleString('en-IN')+(k===1?'+':'');if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}else el.classList.add('on')}),{threshold:.2});
+document.querySelectorAll('[data-c]').forEach(e=>io.observe(e));
+document.querySelectorAll('.sec h2,.card').forEach(e=>{if(e.closest('.hero'))return;e.classList.add('rv-in');io.observe(e)});
 $('f').addEventListener('submit',e=>{e.preventDefault();$('ok').style.display='block'});
 }
 </script>
